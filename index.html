@@ -4,17 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>الذكاء للطاقة الشمسية</title>
+<meta name="theme-color" content="#11141f">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE: واثق ومرحّب، شركة نجفية تشرح للزبون بلغة بسيطة
    IDEA: لوحة تحكم منظومة شمسية — الزبون يحرّك الأمبير فتتكوّن منظومته أمامه
    PICTURE: مصفوفة ألواح تحت شمس، ونتيجة الحاسبة كشبكة ألواح حيّة
-   COLOUR and TYPE: أبيض ونيلي — نيلي الشعار #1e1b4a ونيلي فاتح #3b33a8، سماوي الشعار للتفاصيل — Readex Pro
+   COLOUR and TYPE: أبيض ونيلي — نيلي الشعار #11141f ونيلي فاتح #ef4444، سماوي الشعار للتفاصيل — Readex Pro
    LAYOUT: شريط علوي، بطل، أرقام، حاسبة، دليل الاختيار، منتجات، خدمات، تواصل */
-:root{color-scheme:light;--bg:#fff;--deep:#f3f3fa;--navy:#1e1b4a;--card:#fff;--line:#e2e1f0;--ink:#1e1b4a;--mute:#5d5a80;--cy:#07b6d5;--gr:#3b33a8;--gr2:#1e1b4a}
-.dk{--ink:#fff;--mute:#c9c7ea;--line:#3d3980;--card:#2a2663;--deep:#16143a;--gr:#a9a4ff;background:#1e1b4a;color:var(--ink)}
-.dk .btn.pri{background:#fff;color:#1e1b4a;box-shadow:none}
+:root{color-scheme:dark;--bg:#11141f;--deep:#0b0d15;--navy:#11141f;--card:#181c29;--line:#2a2f40;--ink:#f2f3f7;--mute:#a3a8b8;--cy:#ef4444;--gr:#ef4444;--gr2:#b91c1c}
+.dk{--ink:#fff;--mute:#b8bcc9;--line:#2a2f40;--card:#1b1f2d;--deep:#0a0c14;--gr:#ff6b6b;background:#0a0c14;color:var(--ink)}
+.dk .btn.pri{background:linear-gradient(90deg,#ef4444,#b91c1c);color:#fff}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Readex Pro",Tahoma,sans-serif;overflow-x:clip}
@@ -25,7 +29,7 @@ a{color:inherit}
 .wrap{max-width:1200px;margin:auto}
 .lead{color:var(--mute);font-size:17px;max-width:62ch;margin:10px 0 0}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;font:600 17px "Readex Pro",sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
-.btn.pri{background:linear-gradient(90deg,var(--gr),var(--gr2));color:#fff;box-shadow:0 8px 24px #3b33a833}
+.btn.pri{background:linear-gradient(90deg,var(--gr),var(--gr2));color:#fff;box-shadow:0 8px 24px #ef444433}
 .btn.sec{border-color:currentColor;color:var(--ink);background:transparent}
 .btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--cy);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
@@ -34,11 +38,13 @@ a{color:inherit}
 <body>
 
 <style>
-header{position:sticky;top:0;z-index:20;background:#ffffffee;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:20;background:#11141fee;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .bar{max-width:1200px;margin:auto;display:flex;align-items:center;gap:18px;padding:10px max(4vw,14px);flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.brand svg{width:46px;height:46px;border-radius:12px;flex:none}
-.brand b{display:block;font-size:19px;line-height:1.1}.brand small{color:var(--mute);font-size:13px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;padding:4px 0}
+.brand .mk{width:34px;height:52px;flex:none;filter:drop-shadow(0 0 10px #ef444466);transition:transform .3s}
+.brand:hover .mk{transform:translateY(-2px)}
+.brand .sep{width:1.5px;height:40px;flex:none;background:linear-gradient(transparent,#ef4444,transparent)}
+.brand b{display:block;font-size:25px;font-weight:700;line-height:1.05;color:#fff}.brand small{display:block;color:var(--mute);font-size:12px;margin-top:3px}
 nav{display:flex;gap:4px;margin-inline-start:auto;overflow-x:auto}
 nav a{flex:none;text-decoration:none;color:var(--mute);padding:8px 12px;border-radius:10px;font-size:15px}
 nav a:hover{color:var(--ink);background:var(--deep)}
@@ -46,7 +52,7 @@ nav a:hover{color:var(--ink);background:var(--deep)}
 </style>
 <header><div class="bar">
   <a class="brand" href="#top" aria-label="الذكاء">
-    <svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" fill="#1e1b4a"/><use href="#logo"/></svg>
+    <svg class="mk" viewBox="26 9 46 70" aria-hidden="true"><use href="#logo"/></svg><i class="sep" aria-hidden="true"></i>
     <span><b>الذكاء</b><small>للحلول البرمجية والطاقة الشمسية</small></span>
   </a>
   <nav aria-label="أقسام الموقع">
@@ -54,11 +60,11 @@ nav a:hover{color:var(--ink);background:var(--deep)}
   </nav>
 </div></header>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-  <g id="logo"><circle cx="50" cy="24" r="12" fill="none" stroke="#07b6d5" stroke-width="3.4"/><circle cx="50" cy="24" r="6.6" fill="#07b6d5"/><circle cx="62.5" cy="24" r="2.8" fill="#fff"/><path d="M33 45H51a13.5 13.5 0 0 1 0 27H35" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/></g>
+  <g id="logo"><circle cx="50" cy="24" r="12" fill="none" stroke="#ef4444" stroke-width="3.4"/><circle cx="50" cy="24" r="6.6" fill="#ef4444"/><circle cx="62.5" cy="24" r="2.8" fill="#fff"/><path d="M33 45H51a13.5 13.5 0 0 1 0 27H35" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/></g>
 </defs></svg>
 
 <style>
-.hero{background:radial-gradient(900px 500px at 15% 10%,#3b33a866,transparent 60%),#1e1b4a;padding-top:clamp(36px,6vw,80px)}
+.hero{background:radial-gradient(900px 500px at 15% 10%,#ef444466,transparent 60%),#11141f;padding-top:clamp(36px,6vw,80px)}
 .hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
 .hero h1{font-size:clamp(40px,6.5vw,68px);font-weight:700;line-height:1.15}
 .hero h1 span{color:var(--gr)}
@@ -79,8 +85,8 @@ nav a:hover{color:var(--ink);background:var(--deep)}
       <a class="btn sec" href="#products"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 16 5-5 4 4 3-3 6 6"/></svg>منتجاتنا</a>
     </div>
     <div class="kinds">
-      <a href="#calc" data-go="amp"><b>من 6 kW</b><span>المنزلي</span></a>
-      <a href="#calc" data-go="amp"><b>من 10 kW</b><span>التجاري</span></a>
+      <a href="#calc" data-go="home"><b>من 6 kW</b><span>المنزلي</span></a>
+      <a href="#calc" data-go="shop"><b>من 10 kW</b><span>التجاري</span></a>
       <a href="#calc" data-go="pump"><b>جميع الأحجام</b><span>المضخات</span></a>
     </div>
   </div>
@@ -89,7 +95,7 @@ nav a:hover{color:var(--ink);background:var(--deep)}
     <radialGradient id="sun"><stop offset="0" stop-color="#ffe9a0"/><stop offset=".5" stop-color="#ffc83d"/><stop offset="1" stop-color="#ffc83d00"/></radialGradient>
     <pattern id="cell" width="22" height="16" patternUnits="userSpaceOnUse"><rect width="22" height="16" fill="url(#pv)"/><path d="M22 0V16M0 16H22" stroke="#9cc4ff55" stroke-width="1"/></pattern></defs>
     <circle cx="330" cy="80" r="90" fill="url(#sun)"/><circle cx="330" cy="80" r="34" fill="#ffd45a"/>
-    <path d="M0 330 Q220 290 440 330 V380H0Z" fill="#14305a"/>
+    <path d="M0 330 Q220 290 440 330 V380H0Z" fill="#1b1f2d"/>
     <g transform="translate(40 170) skewX(-18)">
       <rect x="40" y="0" width="330" height="120" rx="6" fill="url(#cell)" stroke="#cfe0ff" stroke-width="3"/>
       <path d="M40 2 L370 2" stroke="#ffffff88" stroke-width="3"/>
@@ -101,7 +107,7 @@ nav a:hover{color:var(--ink);background:var(--deep)}
 </div></section>
 
 <style>
-.feat{background:linear-gradient(135deg,#3b33a8,#1e1b4a);color:#fff}
+.feat{background:linear-gradient(135deg,#ef4444,#991b1b);color:#fff}
 .fgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;text-align:center}
 .fgrid b{display:block;font-size:clamp(24px,3vw,34px);font-weight:700}
 .fgrid span{opacity:.92}
@@ -118,6 +124,18 @@ nav a:hover{color:var(--ink);background:var(--deep)}
 #calc{background:var(--deep)}
 .cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:28px;align-items:start}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,2.5vw,28px)}
+.wtop{display:flex;align-items:center;gap:12px;color:var(--mute);font-size:14px;margin-bottom:18px}.wbar{flex:1;height:6px;background:var(--deep);border-radius:6px;overflow:hidden}.wbar i{display:block;height:100%;background:var(--gr);width:0;transition:width .3s}
+.wq{font-size:clamp(22px,3vw,28px);margin-bottom:18px}
+.ch{display:grid;gap:10px}.ch.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ch button{display:block;text-align:start;min-height:64px;padding:14px 16px;border-radius:16px;border:2px solid var(--line);background:var(--deep);color:var(--ink);font:16px "Readex Pro",sans-serif;cursor:pointer}
+.ch button b{display:block;font-size:18px}.ch button span{color:var(--mute);font-size:14px}
+.ch button[aria-pressed=true]{border-color:var(--gr);background:#2a1a1f}
+.num.nb{flex-wrap:nowrap}.num input{-moz-appearance:textfield;appearance:textfield}.num input::-webkit-inner-spin-button,.num input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}.num.nb input{text-align:center;font-size:30px;width:0;flex:1 1 0;padding:0 4px}.num.nb span{padding:0 6px}
+.pm{flex:none;width:52px;height:52px;margin:4px;border-radius:10px;border:0;background:var(--card);color:var(--ink);font-size:24px;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.chips button{min-width:52px;min-height:44px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:600 16px "Readex Pro",sans-serif;cursor:pointer}.chips button.on{background:var(--gr);border-color:var(--gr);color:#fff}
+.wnav{display:flex;gap:10px;margin-top:20px}.wnav .btn{flex:1}.wnav #wnext{flex:2}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:420px){.ch.two{grid-template-columns:1fr}}
 .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;background:var(--deep);padding:6px;border-radius:16px;margin-bottom:22px}
 .tabs button{min-height:46px;border:0;border-radius:12px;background:transparent;color:var(--mute);font:600 15px "Readex Pro",sans-serif;cursor:pointer}
 .tabs button[aria-selected=true]{background:var(--gr);color:#fff}
@@ -129,17 +147,17 @@ nav a:hover{color:var(--ink);background:var(--deep)}
 .num input{flex:1;min-height:52px;border:0;background:transparent;color:var(--ink);font:700 22px "Readex Pro",sans-serif;padding:0 14px;outline:0}
 .num span{padding:0 14px;color:var(--mute);white-space:nowrap}
 .go{width:100%;min-height:62px;font-size:20px;margin-top:6px;animation:pulse 2s infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 8px #3b33a82e}}
-.warn{background:#fff6df;border:1px solid #f0c36b;color:#7a5300;border-radius:12px;padding:12px 14px;font-size:15px;margin:0 0 12px}
-.warn.ok{background:#eeedff;border-color:#b9b5f0;color:#2f2a85}
+@keyframes pulse{50%{box-shadow:0 0 0 8px #ef44442e}}
+.warn{background:#2a2310;border:1px solid #8a6d1f;color:#ffd27a;border-radius:12px;padding:12px 14px;font-size:15px;margin:0 0 12px}
+.warn.ok{background:#1b1f2d;border-color:#3a3f52;color:#f2f3f7}
 .bh{margin:18px 0 4px;font-size:18px!important;color:var(--ink)!important;font-weight:700!important}
-.bom{font-size:14px}.bom td{vertical-align:top}.bom .md{direction:ltr;text-align:right;color:#0b7f96;font-size:13px}.bom .q{white-space:nowrap;color:var(--gr);font-weight:700}
+.bom{font-size:14px}.bom td{vertical-align:top}.bom .md{direction:ltr;text-align:right;color:#ff8a8a;font-size:13px}.bom .q{white-space:nowrap;color:var(--gr);font-weight:700}
 .of{margin-top:22px;padding-top:6px;border-top:1px solid var(--line)}
 .in{width:100%;min-height:48px;border-radius:12px;background:var(--deep);color:var(--ink);border:1px solid var(--line);padding:10px 12px;font:16px "Readex Pro",sans-serif;resize:vertical}
 .in:focus-visible{outline:3px solid var(--cy);outline-offset:1px}
-.omsg{margin:10px 0 0;font-size:15px;min-height:1em}.omsg.ok{background:#eeedff;border:1px solid #b9b5f0;color:#2f2a85;border-radius:12px;padding:12px 14px}.omsg.bad{color:#c0392b}
+.omsg{margin:10px 0 0;font-size:15px;min-height:1em}.omsg.ok{background:#1b1f2d;border:1px solid #3a3f52;color:#f2f3f7;border-radius:12px;padding:12px 14px}.omsg.bad{color:#ff7b7b}
 .wa2{display:block;text-align:center;margin-top:12px;color:var(--mute);font-size:14px}
-.err{color:#c0392b;margin:8px 0 0;min-height:1em;font-size:14px}
+.err{color:#ff7b7b;margin:8px 0 0;min-height:1em;font-size:14px}
 .wait{text-align:center;color:var(--mute);padding:30px 10px}
 .res.stale .big,.res.stale .det{opacity:.45}
 select{width:100%;min-height:48px;border-radius:12px;background:var(--deep);color:var(--ink);border:1px solid var(--line);padding:0 12px;font:16px "Readex Pro",sans-serif}
@@ -163,34 +181,81 @@ select{width:100%;min-height:48px;border-radius:12px;background:var(--deep);colo
 </style>
 <section class="band" id="calc"><div class="wrap">
   <h2>احسب منظومتك الشمسية</h2>
-  <p class="lead">اختر الطريقة الأسهل لك: حسب الأمبيرية التي تأخذها من المولدة، أو حسب الأجهزة في بيتك، أو حسب قدرة المضخة الزراعية.</p>
+  <p class="lead">جاوب على كم سؤال بسيط، وتطلع لك منظومتك كاملة ويَّا قائمة المواد.</p>
   <div class="cgrid">
-    <div class="panel">
-      <div class="tabs" role="tablist">
-        <button role="tab" id="t-amp" aria-selected="true" data-m="amp">حسب الأمبير</button>
-        <button role="tab" id="t-app" aria-selected="false" data-m="app">حسب الأجهزة</button>
-        <button role="tab" id="t-pump" aria-selected="false" data-m="pump">مضخة زراعية</button>
+    <div class="panel wiz" id="wiz">
+      <div class="wtop"><span id="wcount">سؤال 1 من 6</span><div class="wbar"><i id="wbar"></i></div></div>
+
+      <div class="stp" data-s="type">
+        <h3 class="wq">شنو تريد تشغّل بالطاقة الشمسية؟</h3>
+        <div class="ch">
+          <button type="button" data-v="home"><b>بيت</b><span>تشغيل البيت ليلاً ونهاراً</span></button>
+          <button type="button" data-v="shop"><b>محل أو شركة</b><span>منظومات تجارية</span></button>
+          <button type="button" data-v="pump"><b>مضخة زراعية</b><span>سقي المزارع بالشمس</span></button>
+        </div>
       </div>
-      <div id="m-amp">
-        <div class="f"><label for="dayA">الأمبير المطلوب نهاراً</label><div class="num"><input type="number" id="dayA" min="1" max="200" value="10" inputmode="numeric"><span>أمبير</span></div><small>من 1 إلى 200 أمبير — كل 1 أمبير ≈ 220 واط</small></div>
-        <div class="f"><label for="nightA">الأمبير المطلوب ليلاً</label><div class="num"><input type="number" id="nightA" min="0" max="200" value="5" inputmode="numeric"><span>أمبير</span></div><small>اكتب 0 إذا تريد منظومة نهارية فقط بدون بطاريات</small></div>
+
+      <div class="stp" data-s="how" hidden>
+        <h3 class="wq">تعرف شكد أمبير تحتاج؟</h3>
+        <div class="ch">
+          <button type="button" data-v="amp"><b>نعم، أعرف الأمبيرية</b><span>مثلاً اشتراكي بالمولدة 10 أمبير</span></button>
+          <button type="button" data-v="app"><b>لا، خلّي أختار أجهزتي</b><span>الحاسبة تحسب الأمبيرية بدالك</span></button>
+        </div>
       </div>
-      <div id="m-app" hidden>
+
+      <div class="stp" data-s="amp" hidden>
+        <h3 class="wq">شكد أمبير تحتاج بالنهار؟</h3>
+        <div class="f"><label for="dayA" class="sr">الأمبير المطلوب نهاراً</label><div class="num nb"><button type="button" class="pm" data-t="dayA" data-d="1" aria-label="زيادة">+</button><input type="number" id="dayA" min="1" max="200" value="10" inputmode="numeric"><span>أمبير</span><button type="button" class="pm" data-t="dayA" data-d="-1" aria-label="إنقاص">−</button></div>
+        <div class="chips" data-t="dayA"><button type="button">5</button><button type="button">10</button><button type="button">15</button><button type="button">20</button><button type="button">30</button><button type="button">50</button></div>
+        <small>من 1 إلى 200 أمبير. إذا ما تعرف، رقم اشتراكك بالمولدة بداية جيدة.</small></div>
+      </div>
+
+      <div class="stp" data-s="app" hidden>
+        <h3 class="wq">شنو الأجهزة اللي عندك؟</h3>
+        <p class="note" style="margin-top:0">حدد العدد، وأشّر «ليلاً» على الأجهزة اللي تريدها تشتغل بالليل.</p>
         <div class="apps" id="apps"></div>
       </div>
-      <div id="m-pump" hidden>
-        <div class="f"><label for="hp">قدرة المضخة</label><select id="hp"></select></div>
-        <div class="f"><label for="ph">ساعات السقي يومياً</label><div class="num"><input type="number" id="ph" min="1" max="12" value="6" inputmode="numeric"><span>ساعة</span></div></div>
+
+      <div class="stp" data-s="night" hidden>
+        <h3 class="wq">تحتاج كهرباء بالليل؟</h3>
+        <div class="ch two" id="nightCh">
+          <button type="button" data-v="yes"><b>نعم</b><span>مع بطاريات تخزن كهرباء الشمس</span></button>
+          <button type="button" data-v="no"><b>لا، بالنهار بس</b><span>منظومة بدون بطاريات</span></button>
+        </div>
+        <div id="nightMore" hidden>
+          <div class="f" id="f-na"><label for="nightA">شكد أمبير تحتاج بالليل؟</label><div class="num nb"><button type="button" class="pm" data-t="nightA" data-d="1" aria-label="زيادة">+</button><input type="number" id="nightA" min="0" max="200" value="5" inputmode="numeric"><span>أمبير</span><button type="button" class="pm" data-t="nightA" data-d="-1" aria-label="إنقاص">−</button></div>
+          <div class="chips" data-t="nightA"><button type="button">3</button><button type="button">5</button><button type="button">10</button><button type="button">15</button><button type="button">20</button></div></div>
+          <div class="f" id="f-nh"><label for="nh">كم ساعة بالليل؟</label><div class="num nb"><button type="button" class="pm" data-t="nh" data-d="1" aria-label="زيادة">+</button><input type="number" id="nh" min="0" max="14" value="6" inputmode="numeric"><span>ساعة</span><button type="button" class="pm" data-t="nh" data-d="-1" aria-label="إنقاص">−</button></div>
+          <div class="chips" data-t="nh"><button type="button">4</button><button type="button">6</button><button type="button">8</button><button type="button">10</button><button type="button">12</button></div></div>
+        </div>
       </div>
-      <div id="common">
-        <div class="f" id="f-nh"><label for="nh">ساعات التشغيل ليلاً</label><div class="num"><input type="number" id="nh" min="0" max="14" value="6" inputmode="numeric"><span>ساعة</span></div></div>
-        <div class="f"><label for="phs">نوع الكهرباء عندك</label><select id="phs"><option value="1">سنغل فيز — خط واحد (أغلب البيوت)</option><option value="3">ثري فيز — 3 خطوط (محلات ومعامل وبيوت كبيرة)</option></select></div>
+
+      <div class="stp" data-s="pump" hidden>
+        <h3 class="wq">شكد قدرة المضخة؟</h3>
+        <div class="f"><label for="hp">قدرة المضخة بالحصان</label><select id="hp"></select></div>
+        <div class="f"><label for="ph">كم ساعة تسقي يومياً؟</label><div class="num nb"><button type="button" class="pm" data-t="ph" data-d="1" aria-label="زيادة">+</button><input type="number" id="ph" min="1" max="12" value="6" inputmode="numeric"><span>ساعة</span><button type="button" class="pm" data-t="ph" data-d="-1" aria-label="إنقاص">−</button></div></div>
+      </div>
+
+      <div class="stp" data-s="phase" hidden>
+        <h3 class="wq">شنو نوع الكهرباء عندك؟</h3>
+        <select id="phs" hidden><option value="1">1</option><option value="3">3</option></select>
+        <div class="ch two" id="phsCh">
+          <button type="button" data-v="1"><b>سنغل فيز</b><span>خط واحد — أغلب البيوت</span></button>
+          <button type="button" data-v="3"><b>ثري فيز</b><span>3 خطوط — محلات ومعامل وبيوت كبيرة</span></button>
+        </div>
+        <p class="note">إذا ما تعرف، اختار سنغل فيز، وفريقنا يتأكد عند الكشف.</p>
+      </div>
+
+      <div class="stp" data-s="final" hidden>
+        <h3 class="wq">آخر خطوة</h3>
+        <div class="f"><label for="area">المساحة المتوفرة للألواح (اختياري)</label><div class="num"><input type="number" id="area" min="1" max="100000" placeholder="مثلاً 100" inputmode="numeric"><span>م²</span></div><small>مساحة السطح أو الأرض الفارغة اللي تجيها شمس — اتركها فارغة إذا ما تعرفها</small></div>
+        <div class="f" id="f-bt"><label for="loc">وين تريد تركّب البطاريات؟</label><select id="loc"><option value="in">داخل البيت</option><option value="out">خارج البيت — مقاومة للماء والغبار</option></select></div>
         <div class="f"><label for="pw">اللوح الشمسي AIKO</label><select id="pw"><option value="645">645 واط</option><option value="650" selected>650 واط</option><option value="660">660 واط</option></select></div>
-        <div class="f"><label for="area">المساحة المتوفرة لديك للألواح (اختياري)</label><div class="num"><input type="number" id="area" min="1" max="100000" placeholder="مثلاً 100" inputmode="numeric"><span>م²</span></div><small>مساحة السطح أو الأرض الفارغة المعرّضة للشمس — اتركها فارغة إذا لا تعرفها</small></div>
-        <div class="f" id="f-bt"><label for="loc">مكان تركيب البطاريات</label><select id="loc"><option value="in">داخل البيت</option><option value="out">خارج البيت — مقاومة للماء والغبار</option></select><small>البطارية تخزن كهرباء الشمس بالنهار حتى يشتغل بيتك بالليل. الحاسبة تحسب عدد البطاريات المناسب تلقائياً.</small></div>
+        <button type="button" class="btn pri go" id="go">احتسب منظومتي</button>
       </div>
-      <button type="button" class="btn pri go" id="go">احتسب الآن — اضغط هنا</button>
+
       <p class="err" id="err" role="alert"></p>
+      <div class="wnav"><button type="button" class="btn sec" id="wback">رجوع</button><button type="button" class="btn pri" id="wnext">التالي</button></div>
     </div>
     <div class="panel res" aria-live="polite">
       <h3>منظومتك المقترحة</h3>
@@ -229,7 +294,7 @@ select{width:100%;min-height:48px;border-radius:12px;background:var(--deep);colo
 <style>
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
 .step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
-.step i{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:#eeedff;color:var(--gr);font-style:normal;font-weight:700;font-size:20px;margin-bottom:12px}
+.step i{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:#2a1a1f;color:var(--gr);font-style:normal;font-weight:700;font-size:20px;margin-bottom:12px}
 .step h3{font-size:19px;margin-bottom:8px}.step p{margin:0;color:var(--mute);font-size:15px}
 table{width:100%;border-collapse:collapse;margin-top:14px}th,td{padding:10px 12px;text-align:start;border-bottom:1px solid var(--line)}th{color:var(--mute);font-weight:400;font-size:14px}td.n{white-space:nowrap;color:var(--gr);font-weight:600}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:36px}
@@ -265,7 +330,7 @@ table{width:100%;border-collapse:collapse;margin-top:14px}th,td{padding:10px 12p
 #products{background:var(--deep)}
 .pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
 .prod{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}
-.prod svg{display:block;width:100%;height:150px;background:linear-gradient(160deg,#1e1b4a,#14305a)}
+.prod svg{display:block;width:100%;height:150px;background:linear-gradient(160deg,#11141f,#14305a)}
 .prod div{padding:20px}.prod h3{font-size:21px;margin-bottom:10px}
 .prod ul{margin:0;padding-inline-start:18px;color:var(--mute);font-size:15px}
 .kgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
@@ -276,11 +341,11 @@ table{width:100%;border-collapse:collapse;margin-top:14px}th,td{padding:10px 12p
   <h2>منتجاتنا</h2>
   <p class="lead">كل مكونات المنظومة من مكان واحد، مع التركيب والحمايات.</p>
   <div class="pgrid">
-    <article class="prod"><svg viewBox="0 0 300 150" aria-hidden="true"><rect x="105" y="20" width="90" height="115" rx="12" fill="#e9eef8"/><rect x="120" y="38" width="60" height="30" rx="4" fill="#0b1026"/><text x="150" y="58" fill="#2ecc71" font-size="14" text-anchor="middle" font-family="sans-serif">5.0kW</text><circle cx="135" cy="90" r="5" fill="#2ecc71"/><circle cx="150" cy="90" r="5" fill="#07b6d5"/><circle cx="165" cy="90" r="5" fill="#ffc83d"/></svg>
+    <article class="prod"><svg viewBox="0 0 300 150" aria-hidden="true"><rect x="105" y="20" width="90" height="115" rx="12" fill="#e9eef8"/><rect x="120" y="38" width="60" height="30" rx="4" fill="#0b1026"/><text x="150" y="58" fill="#2ecc71" font-size="14" text-anchor="middle" font-family="sans-serif">5.0kW</text><circle cx="135" cy="90" r="5" fill="#2ecc71"/><circle cx="150" cy="90" r="5" fill="#ef4444"/><circle cx="165" cy="90" r="5" fill="#ffc83d"/></svg>
       <div><h3>الإنفرترات</h3><ul><li>Solplanet هايبرد سنغل فيز 6 و8 و10 kW</li><li>Solplanet هايبرد ثري فيز من 8 إلى 30 kW</li><li>أون غريد من 6 حتى 150 kW</li><li>أجهزة مراقبة Ai-logger وAi-Hub</li></ul></div></article>
     <article class="prod"><svg viewBox="0 0 300 150" aria-hidden="true"><g transform="translate(70 18) skewX(-12)"><rect width="170" height="110" rx="4" fill="url(#cell)" stroke="#cfe0ff" stroke-width="3"/></g></svg>
       <div><h3>الألواح الشمسية</h3><ul><li>ألواح AIKO عالية الكفاءة</li><li>قدرات 645 و650 و660 واط</li><li>كيبلات KUKA وكونكترات MC4</li><li>حمايات PROJOY: قواطع ومانعات صواعق وبوكسات</li></ul></div></article>
-    <article class="prod"><svg viewBox="0 0 300 150" aria-hidden="true"><rect x="100" y="22" width="100" height="112" rx="10" fill="#e9eef8"/><rect x="118" y="44" width="64" height="12" rx="6" fill="#0b1026"/><rect x="120" y="46" width="44" height="8" rx="4" fill="#2ecc71"/><path d="M152 72 l-14 26h14l-6 22 20-30h-14l8-18z" fill="#07b6d5"/></svg>
+    <article class="prod"><svg viewBox="0 0 300 150" aria-hidden="true"><rect x="100" y="22" width="100" height="112" rx="10" fill="#e9eef8"/><rect x="118" y="44" width="64" height="12" rx="6" fill="#0b1026"/><rect x="120" y="46" width="44" height="8" rx="4" fill="#2ecc71"/><path d="M152 72 l-14 26h14l-6 22 20-30h-14l8-18z" fill="#ef4444"/></svg>
       <div><h3>البطاريات</h3><ul><li>Solplanet ليثيوم 5.12 kWh للسنغل فيز</li><li>داخلية IP20 وخارجية IP66</li><li>بطاريات Ai-HB للثري فيز (ماستر وسليف)</li><li>قابلة للتوسعة لاحقاً</li></ul></div></article>
   </div>
   <div class="kgrid">
@@ -304,16 +369,16 @@ table{width:100%;border-collapse:collapse;margin-top:14px}th,td{padding:10px 12p
 </div></section>
 
 <style>
-#contact{background:linear-gradient(160deg,#2a2580,#1e1b4a)}
+#contact{background:linear-gradient(160deg,#1b1f2d,#11141f)}
 .ct{display:grid;grid-template-columns:auto minmax(0,1fr);gap:40px;align-items:center}
 .ct>svg{width:180px;height:180px;border-radius:28px}
 .ci{display:grid;gap:10px;margin:20px 0}.ci div{display:flex;gap:12px;align-items:center;font-size:18px}.ci svg{width:24px;height:24px;color:var(--cy);flex:none}
 .ltr{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
-footer{padding:24px max(5vw,16px);text-align:center;color:var(--mute);font-size:14px;background:#16143a}
+footer{padding:24px max(5vw,16px);text-align:center;color:var(--mute);font-size:14px;background:#0a0c14}
 @media(max-width:700px){.ct{grid-template-columns:1fr;text-align:center}.ct>svg{margin:auto;width:140px;height:140px}.ci div{justify-content:center}}
 </style>
 <section class="band dk" id="contact"><div class="wrap ct">
-  <svg viewBox="0 0 100 100" role="img" aria-label="شعار الذكاء"><rect width="100" height="100" fill="#1e1b4a"/><g transform="translate(0 -6)"><use href="#logo"/></g><text x="50" y="92" fill="#fff" font-size="13" font-weight="700" text-anchor="middle" font-family="Readex Pro,sans-serif">الذكاء</text></svg>
+  <svg viewBox="0 0 100 100" role="img" aria-label="شعار الذكاء"><rect width="100" height="100" fill="#11141f"/><g transform="translate(0 -6)"><use href="#logo"/></g><text x="50" y="92" fill="#fff" font-size="13" font-weight="700" text-anchor="middle" font-family="Readex Pro,sans-serif">الذكاء</text></svg>
   <div>
     <h2>تواصل معنا</h2>
     <p class="lead">زورونا في المعرض أو اتصلوا بنا لتصميم منظومتكم مجاناً.</p>
@@ -324,7 +389,7 @@ footer{padding:24px max(5vw,16px);text-align:center;color:var(--mute);font-size:
     <div class="cta" style="margin:0"><a class="btn pri" href="https://wa.me/9647731192223">راسلنا على واتساب</a><a class="btn sec" href="#calc">احسب منظومتك</a></div>
   </div>
 </div></section>
-<footer class="dk" style="background:#16143a">© 2026 الذكاء للحلول البرمجية والطاقة الشمسية — النجف، العراق</footer>
+<footer class="dk" style="background:#0a0c14">© 2026 الذكاء للحلول البرمجية والطاقة الشمسية — النجف، العراق · <a href="/privacy.html">سياسة الخصوصية</a></footer>
 
 <script>
 {
@@ -350,12 +415,47 @@ function drawApps(){
 $('apps').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;qty[i]=Math.max(0,Math.min(20,qty[i]+ +b.dataset.d));drawApps();stale()});
 $('apps').addEventListener('change',e=>{if(e.target.dataset.n!=null){night[+e.target.dataset.n]=e.target.checked;stale()}});
 
-function setMode(m){mode=m;
- document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.m==m));
- ['amp','app','pump'].forEach(k=>$('m-'+k).hidden=k!=m);
- $('f-nh').hidden=$('f-bt').hidden=m=='pump';stale()}
-document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>setMode(b.dataset.m));
-document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',()=>setMode(a.dataset.go)));
+let typ='home',typSet=false,howSet=false,phsSet=false,needN=null,cur=0;
+const seq=()=>typ=='pump'?['type','pump','phase','final']:['type','how',mode=='app'?'app':'amp','night','phase','final'];
+function setMode(m){mode=m;stale()}
+const press=(box,v)=>box.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v==v));
+function show(){const S=seq();cur=Math.max(0,Math.min(cur,S.length-1));
+ document.querySelectorAll('.stp').forEach(e=>e.hidden=e.dataset.s!=S[cur]);
+ $('wcount').textContent=`سؤال ${cur+1} من ${S.length}`;$('wbar').style.width=((cur+1)/S.length*100)+'%';
+ $('wback').style.visibility=cur?'visible':'hidden';$('wnext').hidden=S[cur]=='final';
+ $('f-na').hidden=mode!='amp';$('f-bt').hidden=typ=='pump'||needN===false;$('err').textContent='';
+ const r=$('wiz').getBoundingClientRect();if(r.top<0)$('wiz').scrollIntoView({behavior:'smooth',block:'start'});}
+function next(){const st=seq()[cur],need='اختار وحدة من الخيارات حتى نكمل';
+ try{
+  if(st=='type'&&!typSet)throw need;
+  if(st=='how'&&!howSet)throw need;
+  if(st=='amp')val('dayA',1,200);
+  if(st=='night'){if(needN===null)throw need;if(needN){if(mode=='amp')val('nightA',1,200);val('nh',1,14)}}
+  if(st=='pump')val('ph',1,12);
+  if(st=='phase'&&!phsSet)throw need;
+ }catch(m){$('err').textContent=m;return}
+ cur++;show();}
+$('wnext').onclick=next;$('wback').onclick=()=>{cur--;show()};
+document.querySelector('[data-s=type] .ch').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ typ=b.dataset.v;typSet=true;press(e.currentTarget,typ);
+ if(typ=='pump')setMode('pump');else if(mode=='pump')setMode(howSet?(document.querySelector('[data-s=how] [aria-pressed=true]')?.dataset.v||'amp'):'amp');
+ if(typ=='shop'&&!phsSet){$('phs').value='3'}
+ next();});
+document.querySelector('[data-s=how] .ch').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ howSet=true;press(e.currentTarget,b.dataset.v);setMode(b.dataset.v);next();});
+$('nightCh').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ needN=b.dataset.v=='yes';press(e.currentTarget,b.dataset.v);$('nightMore').hidden=!needN;stale();
+ if(needN){if(+$('nh').value<1)$('nh').value=6;if(+$('nightA').value<1)$('nightA').value=5;$('f-na').hidden=mode!='amp'}
+ else{$('nightA').value=0;$('nh').value=0;next()}});
+$('phsCh').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ phsSet=true;$('phs').value=b.dataset.v;press(e.currentTarget,b.dataset.v);stale();next();});
+$('wiz').addEventListener('click',e=>{
+ const pmb=e.target.closest('.pm');if(pmb){const i=$(pmb.dataset.t);i.value=Math.max(+i.min,Math.min(+i.max,(+i.value||0)+ +pmb.dataset.d));i.dispatchEvent(new Event('input'));return}
+ const c=e.target.closest('.chips button');if(c){const box=c.parentElement,i=$(box.dataset.t);i.value=c.textContent;box.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x==c));i.dispatchEvent(new Event('input'))}});
+document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',()=>{
+ const v=a.dataset.go,box=document.querySelector('[data-s=type] .ch');typ=v;typSet=true;press(box,v);
+ setMode(v=='pump'?'pump':(mode=='pump'?'amp':mode));if(v=='shop')$('phs').value='3';cur=1;show()}));
+show();
 document.querySelectorAll('#calc input,#calc select').forEach(el=>{if(!el.closest('#of'))el.addEventListener('input',stale)});
 let done=false;
 function stale(){if(done)$('out').parentElement.classList.add('stale')}
@@ -469,5 +569,6 @@ $('sgrid').innerHTML=SV.map(s=>`<div class="sv"><svg viewBox="0 0 24 24" fill="n
 drawApps();
 }
 </script>
+<script>try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude/.test(location.hostname))navigator.serviceWorker.register('/sw.js').catch(()=>{})}catch(e){}</script>
 </body>
 </html>
