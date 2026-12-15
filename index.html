@@ -569,6 +569,6 @@ $('sgrid').innerHTML=SV.map(s=>`<div class="sv"><svg viewBox="0 0 24 24" fill="n
 drawApps();
 }
 </script>
-<script>try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude/.test(location.hostname))navigator.serviceWorker.register('/sw.js').catch(()=>{})}catch(e){}</script>
+<script>try{if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('/sw.js').catch(()=>{})}catch(e){}</script>
 </body>
 </html>
